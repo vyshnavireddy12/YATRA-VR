@@ -1,5 +1,6 @@
+# YATRA-VR
 
-## yatra VR — Immersive Heritage Journeys
+## Immersive Heritage Journeys
 ![ReactJS](https://img.shields.io/badge/React.JS-blue) 
 ![MongoDB](https://img.shields.io/badge/MongoDB-Database-green)
 ![NodeJS](https://img.shields.io/badge/NodeJS-connector-orange)
