@@ -1,0 +1,412 @@
+/* Position the Navbar at the top */
+.main {
+    height: 100%;
+    width: 100%;
+    overflow:hidden;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+      rgba(0, 0, 0, 0.3) 0px 30px 60px -30px !important;
+    z-index: 1000; /* Ensure Navbar appears above other content */
+}
+
+
+/* Home component styles */
+.home-container {
+    background-color: #fdf6f0; /* Set your desired background color */
+    display: flex;
+    margin-top: 25px;
+    width: 100%;
+    height: 575px;
+    z-index: 1;
+}
+  
+
+/* two div's side by side */
+.tag-line, .collage {
+    margin-top: 0px;
+    width: 50%; /* Set both divs to take up 50% of the container */
+    padding: 0px; /* Add padding as needed */
+    height: 100%;
+}
+
+.tag-line {
+    position: relative;
+    background-color: #fdf6f0;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+  
+.tag-line h1 {
+    position: relative;
+    font-size: 5rem;
+    color: rgb(36, 36, 77);;
+    text-transform: uppercase;
+    text-align: center;
+    top: -180px;
+}
+
+.sphere-img {
+    position: absolute; /* Position the sphere image absolutely */
+    top: 0; 
+    left: 0; 
+    width: 15rem; 
+    height: 12rem; 
+}
+
+.curly-img {
+    position: absolute;
+    right: 0;
+    top: 10rem;
+    animation: moveUpDown 2s infinite alternate; 
+    width: 100px; 
+    height: auto; /* Automatically adjust the height to maintain aspect ratio */
+}
+
+@keyframes moveUpDown {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-40px); /* Adjust the distance you want the image to move */
+    }
+}
+
+.building-img {
+    position: absolute; /* Position the building image absolutely */
+    bottom: 0;
+    left: 0;
+    animation: moveLeftRight 5s infinite alternate;
+    width: 30rem;
+    height: 20rem;
+}
+@keyframes moveLeftRight {
+    0% {
+        transform: translateX(0px);
+    }
+    100% {
+        transform: translateX(100%); /* Adjust the distance you want the image to move */
+    }
+}
+.collage {
+    position: relative;
+    background-color: #fdf6f0; /* Adjust as needed */
+    /* height: 100vh; */
+    width: 50%; 
+    z-index: 0;
+    pointer-events: none;
+}
+
+.collage-img {
+    padding-right: 20px;
+    position: relative;
+    width: 90%; /* Set the width of the image to 100% of its parent div */
+    height: 100%; /* Maintain the aspect ratio of the image */
+    transform: scale(1.2); /* Adjust the scale value as needed */
+    z-index: 1;
+    /* animation: rotateAnimation 10s linear infinite alternate; */
+    pointer-events: none;
+}
+
+@keyframes rotateAnimation {
+    from {
+      transform: rotate(0deg); /* Start rotation from 0 degrees */
+    }
+    to {
+      transform: rotate(45deg); /* Rotate image fully in a clockwise direction */
+    }
+}
+
+.snake-img {
+    position: absolute; /* Position the snake image absolutely */
+    top: 0;
+    right: 0;
+    width: 80%;
+    height: 100%;
+    z-index: -1; 
+    animation: moveUpDown 2s infinite alternate; 
+}
+.snakeL-img {
+    position: absolute; /* Position the snake image absolutely */
+    top: 20px;
+    left: 80px;
+    width: 80%;
+    height: 100%;
+    z-index: -1; 
+}
+
+/**********************************************************/
+/* Image 360 css styles */
+.image-container {
+    height: 575px;
+    width: 100%;
+    background-color: white;
+} 
+/*********************************************************/
+/* Religious Place Css styles */
+.religious-places {
+    height: 775px;
+    width: 100%;
+    background-color: rgb(236, 227, 221);
+}
+
+
+
+/*********************************************************/
+/* Who are We => Mid-Section */
+.mid-container {
+    display: flex;
+    height: 675px;
+    width: 100%;
+    /* margin-bottom: 80px; */
+    background-color: #fdf6f0;
+}
+
+.mid-left, .mid-right {
+  width: 50%; /* Each container takes up 50% of the width */
+}
+.mid-left {
+    background-color: #fdf6f0;
+    align-items: center;
+}
+.collage2-img {
+    padding-left: 230px;
+    padding-top: 50px;
+    position: relative;
+    width: 90%; /* Set the width of the image to 100% of its parent div */
+    height: 90%; /* Maintain the aspect ratio of the image */
+    z-index: 1;
+    /* animation: rotateAnimation 10s linear infinite alternate; */
+    pointer-events: none;
+}
+.mid-right {
+    background-color: #e8b07f;
+}
+
+/* yatra VR landing experience */
+.yatra-home {
+  overflow: hidden;
+}
+
+.yatra-home .home-container {
+  height: 660px;
+  margin-top: 0;
+  background:
+    radial-gradient(circle at 78% 24%, rgba(239, 173, 102, 0.28), transparent 22rem),
+    linear-gradient(135deg, #fffaf4 0%, #f7eadc 100%);
+  border-bottom: 1px solid rgba(109, 44, 32, 0.08);
+}
+
+.yatra-home .tag-line {
+  align-items: flex-start;
+  padding: 70px 7vw 40px 10vw;
+  background: transparent;
+  z-index: 2;
+}
+
+.yatra-home .hero-eyebrow {
+  position: relative;
+  z-index: 3;
+  margin: 0 0 14px;
+  color: #a45a32;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.yatra-home .tag-line h1 {
+  position: relative;
+  top: auto;
+  max-width: 660px;
+  margin: 0 0 18px;
+  color: #242132;
+  font-size: clamp(4.8rem, 5.2vw, 7.4rem);
+  line-height: 0.98;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: -0.04em;
+}
+
+.yatra-home .tag-line h1 span {
+  display: block;
+  color: #7b3a2d;
+}
+
+.hero-copy {
+  max-width: 560px;
+  color: #625d66;
+  font-size: clamp(1.6rem, 1.4vw, 2rem);
+  line-height: 1.55;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 26px;
+  z-index: 3;
+}
+
+.hero-primary,
+.hero-secondary {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 12px 24px;
+  border: 1px solid #7b3a2d;
+  font-size: 1.55rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.hero-primary {
+  color: white;
+  background: #7b3a2d;
+  box-shadow: 0 12px 26px rgba(123, 58, 45, 0.22);
+}
+
+.hero-secondary {
+  color: #7b3a2d;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.hero-primary:hover,
+.hero-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 30px rgba(123, 58, 45, 0.18);
+}
+
+.yatra-home .search-bar-container {
+  margin-top: 20px;
+  z-index: 3;
+  width: min(520px, 100%);
+}
+
+.yatra-home .search-input {
+  height: 50px;
+  border: 1px solid rgba(123, 58, 45, 0.16);
+  border-radius: 999px 0 0 999px;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 1.5rem;
+  padding: 0 18px;
+  outline: none;
+}
+
+.yatra-home .search-input:focus {
+  border-color: #b66a49;
+  box-shadow: 0 0 0 4px rgba(182, 106, 73, 0.1);
+}
+
+.yatra-home .search-button {
+  height: 50px;
+  border-radius: 0 999px 999px 0;
+  background: #7b3a2d;
+  background-image: none;
+  padding-inline: 22px;
+}
+
+.yatra-home .collage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 120ms ease-out;
+  background: transparent;
+}
+
+.yatra-home .collage-img {
+  width: 88%;
+  height: 82%;
+  object-fit: contain;
+  transform: scale(1);
+  filter: drop-shadow(0 28px 28px rgba(85, 45, 34, 0.18));
+}
+
+.yatra-home .building-img,
+.yatra-home .sphere-img {
+  opacity: 0.5;
+}
+
+.yatra-home .religious-places {
+  height: auto;
+  min-height: 610px;
+  padding: 70px 5vw 60px;
+  background: #f4eee7;
+}
+
+.yatra-home .data {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  cursor: pointer;
+}
+
+.yatra-home .data:hover,
+.yatra-home .data:focus-visible {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 38px rgba(67, 45, 34, 0.14);
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .yatra-home .home-container {
+    height: auto;
+    min-height: 650px;
+  }
+
+  .yatra-home .tag-line {
+    width: 58%;
+    padding: 50px 4vw 40px 6vw;
+  }
+
+  .yatra-home .tag-line h1 {
+    font-size: 5rem;
+  }
+
+  .yatra-home .collage {
+    width: 42%;
+  }
+}
+
+@media (max-width: 680px) {
+  .yatra-home .home-container {
+    display: block;
+  }
+
+  .yatra-home .tag-line {
+    width: 100%;
+    min-height: 590px;
+    padding: 45px 24px 30px;
+  }
+
+  .yatra-home .tag-line h1 {
+    max-width: 520px;
+    font-size: 4.4rem;
+  }
+
+  .yatra-home .collage {
+    display: none;
+  }
+
+  .hero-actions {
+    width: 100%;
+  }
+
+  .hero-primary,
+  .hero-secondary {
+    flex: 1;
+  }
+
+  .yatra-home .search-input {
+    width: 65%;
+  }
+}
